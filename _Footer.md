@@ -1,1 +1,1 @@
-(c) www.pyxius.com
+(c) Copyright www.pyxius.com
